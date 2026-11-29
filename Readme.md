@@ -355,6 +355,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [curistat](https://github.com/moxiespirit/MyClone/tree/main/volatility_platform) | `Python` | - Futures volatility forecasting for ES/NQ. Daily CVN rating (1-10), regime detection (CRC composite), directional signals, economic event impact analytics. Includes MCP server for AI agent integration.
 - [System R](https://agents.systemr.ai) | `Python` | - Risk intelligence API for trading agents. Pre-trade gate with position sizing (G-formula/Kelly), drawdown analysis, Monte Carlo simulation, regime detection. REST API and MCP server.
 - [QuantDojo Tools Hub](https://quantdojo.ai/tools/) – Free, no-login web calculators for position sizing, Kelly criterion, risk/reward, drawdown recovery, Sharpe ratio, and trading expectancy.
+- [coinpopbit-futures-math](https://github.com/wlwli1/coinpopbit-futures-math) | `JavaScript` `Python` | - Zero-dependency deterministic futures math library (JS ESM/TS and Python 3.9+) for isolated linear/inverse liquidation price, round-trip fee and funding breakeven, risk-based position sizing, weighted average entry price, and fee-adjusted risk-reward estimates, verified against 41 shared cross-language test vectors.
 
 ### Optimization
 
