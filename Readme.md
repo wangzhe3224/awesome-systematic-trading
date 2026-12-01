@@ -322,6 +322,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Jacobian](https://github.com/morluto/jacobian) | `Python`, `MCP`, `CLI` | - Composable mathematics for agent-driven quant research, with exact computation and conjecture testing across polynomial maps, linear algebra, and graph algorithms.
 - [Lacuna](https://github.com/eyenoticeall/Lacuna) | `Python`, `Rust` | - Engine-agnostic quantitative research validation for leakage, overfitting, robustness, costs, and point-in-time evidence.
 - [quantstats](https://github.com/ranaroussi/quantstats) | `Python` | - Portfolio analytics for quants, written in Python
+- [Strata](https://github.com/crxscent/strata-kit) | `Web`, `MCP` | - Hosted tester that grades MT5 strategy reports and account histories A-F, flags grid/martingale and held losers, and reruns MQL5 code on real broker ticks with out-of-sample, double-spread and Monte Carlo checks ([stratatester.com](https://stratatester.com)).
 
 ### Indicators
 
