@@ -321,6 +321,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [honest-signals](https://github.com/MarvinRey7879/honest-signals) | `Python` | - Scores detected chart patterns against the pattern-free baseline for the same market and timeframe, reporting lift with cluster-robust confidence intervals instead of a hit rate against 50%
 - [Jacobian](https://github.com/morluto/jacobian) | `Python`, `MCP`, `CLI` | - Composable mathematics for agent-driven quant research, with exact computation and conjecture testing across polynomial maps, linear algebra, and graph algorithms.
 - [Lacuna](https://github.com/eyenoticeall/Lacuna) | `Python`, `Rust` | - Engine-agnostic quantitative research validation for leakage, overfitting, robustness, costs, and point-in-time evidence.
+- [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) | `TypeScript`, `CLI` | - Validates, scores and explains anomalies in OHLCV, dividend, split and fundamentals data before backtesting, with each rule citing a documented incident or published literature; CLI, SDK and GitHub Action.
 - [quantstats](https://github.com/ranaroussi/quantstats) | `Python` | - Portfolio analytics for quants, written in Python
 
 ### Indicators
