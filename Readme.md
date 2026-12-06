@@ -455,6 +455,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [AlphaAI](https://alphai.io/developers) | `REST API`, `MCP` | - Relevance-scored, ticker-linked financial news (GDELT + SEC EDGAR): every article gets a 1-10 relevance score, a category, and per-ticker impact at ingest, and SEC Form 4 insider filings become scored structured events. Free tier: 20 req/min and 100/day, no card. [MCP](https://alphai.io/mcp)
 - [BDE Score™](https://github.com/hbhqq9/bde-score) ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/hbhqq9/bde-score/master) ![GitHub Repo stars](https://img.shields.io/github/stars/hbhqq9/bde-score?style=social) | `Python`, `MCP` | - AI-powered multi-market stock analysis with transparent multi-factor scoring for 73 stocks across US, HK, and A-share markets. EU AI Act Art.50 compliant. MCP server + REST API.
 - [tickerflow](https://github.com/FaustoS88/Tickerflow) | `Python` | - Async OHLCV for crypto, stocks and forex from one fetch() call, falling back across Binance, CoinGecko, Kraken, KuCoin and Yahoo Finance; crypto needs no API keys, date ranges are paged on Binance and KuCoin, and each result names the provider that served it.
+- [DataQuant](https://app.dataquant.trade) - Financial data API for quantitative research: A-shares, HK and US stocks, crypto, indices, ETFs and macro data, synced daily, built for backtesting. Free tier 5,000 rows/day; REST + MCP server.
 
 ### Alternative
 
