@@ -498,6 +498,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Hydromancer Reservoir](https://hydromancer.xyz/hyperliquid-historical-data) | `S3`, `Parquet`, `REST API` | - Free requester-pays archive of Hyperliquid data: every fill (perps, spot, HIP-3), 1-second candles, daily position snapshots and 1-minute L2 order book snapshots. Paid REST and WebSocket API for live data.
 - [Crypto Futures Fees](https://github.com/loweef/crypto-futures-fees) | `CSV`, `JSON` | - Standard maker/taker fees on USDT perpetuals for 8 exchanges, each row with a check date and an official source link. Fees-only files, dated snapshots, CC BY 4.0, no API key.
 - [CryptoKeyhole](https://cryptokeyhole.com/data-access/) | `REST API`, `MCP` | - On-chain data for Bitcoin, Ethereum and more calculated from its own full nodes, plus market and derivatives data. Free tier needs no API key; free data is CC BY 4.0.
+- [PerpHQ](https://perphq.com/en) | `Web`, `REST API`, `Markdown` | - Compare eight-hour normalized perpetual funding, mark-to-index spreads, and dated VIP 0 maker/taker fees across Binance, Bybit, OKX, Bitget, and Gate.io. The [keyless JSON snapshot](https://perphq.com/api/public/summary) includes all three. [Funding history for Binance BTCUSDT](https://perphq.com/api/series/funding?exchange=binance&symbol=BTCUSDT&limit=120) returns raw percentage rates per funding interval. Spreads are snapshots and fees are dated schedules. [Methodology](https://perphq.com/en/methodology)
 
 ### Prediction Markets
 
