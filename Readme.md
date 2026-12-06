@@ -230,6 +230,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 ### Orderbook
 
 - [The Microprice](https://github.com/sstoikov/microprice/tree/master) - An estimator of the fair price, given the state of the order book.
+- [Fera Terra](https://github.com/FeraTerra/polymarket-paper-trading) | `C++`, `Python` | - Local C++23 L3 Price-Time FIFO Shadow-CLOB simulator quantifying queue-ahead non-fills, in-flight cancel snipes, and 1s/5s markout toxicity vs. naive mid-price fills.
 
 ### Arbitrage (Crypto)
 
