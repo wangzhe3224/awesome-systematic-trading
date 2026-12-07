@@ -580,6 +580,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [大富翁量化](https://github.com/zillionare/zillionare)
 - [Proof Engineering: The Algorithmic Trading Platform](https://medium.com/prooftrading/proof-engineering-the-algorithmic-trading-platform-b9c2f195433d)
 - [KeepRule](https://keeprule.com) - Free investment principles knowledge base with 500+ rules from Buffett, Munger, Graham and more, organized by investing scenarios.
+- [Professional Trading School - Daily COT Notes](https://martintgeorge.substack.com/) - Daily notes on CFTC Commitments of Traders positioning in futures markets (gold, crude oil, currencies, rates): what large speculators and commercials hold and how it changed; written with AI assistance.
 
 ### Tutorials
 
