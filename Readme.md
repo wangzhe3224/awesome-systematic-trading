@@ -572,6 +572,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Advances in Financial Machine Learning](https://github.com/BlackArbsCEO/Adv_Fin_ML_Exercises)
 - [Machine Learning for Asset Managers](https://github.com/emoen/Machine-Learning-for-Asset-Managers)
 - [Portfolio Optimization: Theory and Application (Cambridge University Press, 2025) by Daniel P. Palomar](https://portfoliooptimizationbook.com/)
+- [The Electronic Trading Stack (2026) by Ariel Silahian](https://electronictradinghub.com/books/the-electronic-trading-stack/)
 
 ### Blogs
 
@@ -580,6 +581,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [大富翁量化](https://github.com/zillionare/zillionare)
 - [Proof Engineering: The Algorithmic Trading Platform](https://medium.com/prooftrading/proof-engineering-the-algorithmic-trading-platform-b9c2f195433d)
 - [KeepRule](https://keeprule.com) - Free investment principles knowledge base with 500+ rules from Buffett, Munger, Graham and more, organized by investing scenarios.
+- [Electronic Trading Hub](https://electronictradinghub.com/) - Articles on high-frequency trading system architecture, low-latency engineering, market microstructure and execution.
 
 ### Tutorials
 
