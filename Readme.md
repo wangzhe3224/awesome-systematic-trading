@@ -500,6 +500,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Crypto Futures Fees](https://github.com/loweef/crypto-futures-fees) | `CSV`, `JSON` | - Standard maker/taker fees on USDT perpetuals for 8 exchanges, each row with a check date and an official source link. Fees-only files, dated snapshots, CC BY 4.0, no API key.
 - [CryptoKeyhole](https://cryptokeyhole.com/data-access/) | `REST API`, `MCP` | - On-chain data for Bitcoin, Ethereum and more calculated from its own full nodes, plus market and derivatives data. Free tier needs no API key; free data is CC BY 4.0.
 - [PerpHQ](https://perphq.com/en) | `Web`, `REST API`, `Markdown` | - Compare eight-hour normalized perpetual funding, mark-to-index spreads, and dated VIP 0 maker/taker fees across Binance, Bybit, OKX, Bitget, and Gate.io. The [keyless JSON snapshot](https://perphq.com/api/public/summary) includes all three. [Funding history for Binance BTCUSDT](https://perphq.com/api/series/funding?exchange=binance&symbol=BTCUSDT&limit=120) returns raw percentage rates per funding interval. Spreads are snapshots and fees are dated schedules. [Methodology](https://perphq.com/en/methodology)
+- [AutoCat Scan](https://github.com/ij8055563-wq/auto-cat) | `CLI`, `Node` | - Zero-dependency scanner for one Solana mint: deepest-pool price, market cap, 24h volume, liquidity, holder count, mint/freeze authority, LP-locked share and RugCheck's 0-100 risk score in one command, with `--json` output and exit code 2 for high-risk tokens.
 
 ### Prediction Markets
 
