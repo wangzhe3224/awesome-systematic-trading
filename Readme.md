@@ -240,6 +240,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [bitcoin-arbitrage](https://github.com/maxme/bitcoin-arbitrage) | `Python` | - Bitcoin arbitrage - opportunity detector
 - [R2 Bitcoin Arbitrager](https://github.com/bitrinjani/r2) | `TypeScript` | - R2 Bitcoin Arbitrager is an automatic arbitrage trading system powered by Node.js + TypeScript.
 - [polymm](https://github.com/kachence/polymm) ![GitHub last commit](https://img.shields.io/github/last-commit/kachence/polymm/main) ![GitHub Repo stars](https://img.shields.io/github/stars/kachence/polymm?style=social) | `Python` | - Market-making and arbitrage bot for Polymarket sports markets. De-vigs sportsbook odds to a fair price, quotes passively on the CLOB, and hedges the opposite side. Includes wallet analytics scripts that run against any public Polymarket wallet.
+- [bittensor-delta-neutral-hedge](https://github.com/pjrpjr/bittensor-delta-neutral-hedge) ![GitHub last commit](https://img.shields.io/github/last-commit/pjrpjr/bittensor-delta-neutral-hedge/main) ![GitHub Repo stars](https://img.shields.io/github/stars/pjrpjr/bittensor-delta-neutral-hedge?style=social) | `Python` | - Zero-dependency Python toolkit for 1:1 Bittensor (dTAO) emission delta-neutral hedging on Hyperliquid (`TAO-PERP`) using exact `Fraction` accounting, live L2 slippage and 168h funding-carry modeling, `>=40%` upside liquidation buffers, and Finney Subtensor RPC monitoring.
 
 ## Basic Components
 
