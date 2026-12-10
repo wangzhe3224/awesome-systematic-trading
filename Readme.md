@@ -519,6 +519,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 
 - [Ib_insync](https://github.com/erdewit/ib_insync) | `Python` | - Python sync/async framework for Interactive Brokers API
 - [ibkr-flex-trades](https://github.com/sohayli/ibkr-flex-trades) | `Python` | - Download Interactive Brokers trade executions via the Flex Web Service to CSV, with win rate / expectancy / profit factor summary; single file, stdlib only, read-only
+- [Boxline](https://github.com/vuto-ai/boxline-ibkr) | `Python`, `REST API`, `MCP` | - MIT IB Gateway / TWS `ib_async` CLI and remote MCP for 4-leg SPX / ESTX50 box spread financing, live NY Fed SOFR / ECB ESTR benchmarks, and read-only `whatIfOrder` margin checks.
 - [PENDAX](https://github.com/CompendiumFi/PENDAX-SDK) | `JavaScript` | - A free Javascript library allowing simplified interaction with trading and data commands on a growing list of cryptocurrency exchanges like FTX, OKX, ByBit, & more.
 - [ccxt](https://github.com/ccxt/ccxt) | `Python`, `JavaScript` | - A JavaScript / Python / PHP cryptocurrency trading API with support for more than 100 bitcoin/altcoin exchanges
 - [Coinnect](https://github.com/hugues31/coinnect) | `Rust` | - Coinnect is a Rust library aiming to provide a complete access to main crypto currencies exchanges via REST API.
