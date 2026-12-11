@@ -456,6 +456,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [AlphaAI](https://alphai.io/developers) | `REST API`, `MCP` | - Relevance-scored, ticker-linked financial news (GDELT + SEC EDGAR): every article gets a 1-10 relevance score, a category, and per-ticker impact at ingest, and SEC Form 4 insider filings become scored structured events. Free tier: 20 req/min and 100/day, no card. [MCP](https://alphai.io/mcp)
 - [BDE Score™](https://github.com/hbhqq9/bde-score) ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/hbhqq9/bde-score/master) ![GitHub Repo stars](https://img.shields.io/github/stars/hbhqq9/bde-score?style=social) | `Python`, `MCP` | - AI-powered multi-market stock analysis with transparent multi-factor scoring for 73 stocks across US, HK, and A-share markets. EU AI Act Art.50 compliant. MCP server + REST API.
 - [tickerflow](https://github.com/FaustoS88/Tickerflow) | `Python` | - Async OHLCV for crypto, stocks and forex from one fetch() call, falling back across Binance, CoinGecko, Kraken, KuCoin and Yahoo Finance; crypto needs no API keys, date ranges are paged on Binance and KuCoin, and each result names the provider that served it.
+- [India Market Open Data](https://github.com/tietiy/india-market-open-data) | `CSV`, `ICS` | - Free CC BY 4.0 datasets for India's NSE built from public NSE sources: trading holidays since 2016 with circular references, every F&O expiry date since 2016 plus upcoming dates, and the daily F&O ban list 2018-2026 with ban episodes.
 
 ### Alternative
 
