@@ -294,6 +294,7 @@ Note: 如果标有`Live Trading` 表示具有实时交易功能（至少一个�
 - [Awesome Quant 中文](https://github.com/thuquant/awesome-quant) -  中国的Quant相关资源索引
 - [awesome-deep-trading](https://github.com/cbailes/awesome-deep-trading) - 机器学习的算法交易的资源列表
 - [Awesome Crypto Trading Bots](https://github.com/botcrypto-io/awesome-crypto-trading-bots)
+- [AI 量化导航](https://aiquantnav.com/) - 中文量化及 AI 交易工具目录，提供每日活跃度快照、新项目发现及工具对比，部分链接为推广链接。
 
 ## Buy me a coffee?
 
