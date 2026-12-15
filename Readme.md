@@ -475,6 +475,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Trifecta Oscillator](https://github.com/trifectasignals/oscillator-feed) | `JSON` | - Free daily US market-breadth indicator feed with historical values since 1999. The pre-October 2018 segment is reconstructed, the formula was calibrated using data through June 2023, and the forward publication log began in November 2026.
 - [AllRatesToday](https://allratestoday.com/docs/) | `REST API` | - Exchange rate API with live mid-market rates for 160+ currencies, refreshed about every 60 seconds, and official rates from 141 central banks and 68 tax and customs authorities. SDKs for JS/TS, Python, PHP, Go and Rust; free API key tier, history on paid plans.
 - [India Market Open Data](https://github.com/tietiy/india-market-open-data) | `CSV`, `ICS` | - Free CC BY 4.0 datasets for India's NSE built from public NSE sources: trading holidays since 2016 with circular references, every F&O expiry date since 2016 plus upcoming dates, and the daily F&O ban list 2018-2026 with ban episodes.
+- [RegimeForecast open data](https://regimeforecast.com/data) | `CSV`, `JSON` | - Free files without a key or account: the daily volatility regime of the S&P 500 and 30 other markets, every S&P 500 regime call since 2016 (a walk-forward replay until December 2026, live since), the stock-bond correlation by month since 1980, US recession odds from the yield curve since 1962 and S&P 500 volatility since 1993.
 
 ### Alternative
 
