@@ -542,6 +542,8 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Prediction Market Pro Stats](https://github.com/tipsstats/prediction-market-pro-stats) | `CSV` | - Weekly aggregate statistics on sports prediction markets from public Polymarket, Kalshi and SX data: per-competition hit rates of screened public accounts, and pre-match favourite calibration by probability band and sport. CC BY 4.0. [Website](https://sg.tips/)
 - [NeuPortal Forecast Ledger](https://github.com/neuportalai-ui/experiment-proofs) | `JSON` | - Public archive of AI forecasts on prediction-market questions: each probability is timestamped in Bitcoin via OpenTimestamps and scored against the market price, with a script to verify every proof. CC BY 4.0. [Website](https://neuportal.ai/experiment)
 
+- [Webin Prediction Market & Perp Funding Radar](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html) | `Web`, `REST API`, `MCP` | - Real-time snapshot aggregator separating real-money orderbook quotes (Polymarket CLOB, Kalshi v2) from forecast-only probabilities (Manifold, Metaculus), computing gross pre-fee cross-venue spreads (`spreadBps`) with per-venue expiry/resolution links, plus live Hyperliquid x OKX perpetual funding rates. Live snapshots only (no historical orderbook archive); free no-key preview REST/MCP, uncapped via API key or Base USDC x402. [GitHub](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway)
+
 ## Broker APIs
 
 - [Ib_insync](https://github.com/erdewit/ib_insync) | `Python` | - Python sync/async framework for Interactive Brokers API
