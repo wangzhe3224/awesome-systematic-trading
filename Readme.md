@@ -433,6 +433,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Redis](https://github.com/redis/redis) | `C` | - Redis is an in-memory database that persists on disk.
 - [kdb](https://github.com/KxSystems) | `q` | - Companion files to kdb+ and q
 - [canli-pit-lake](https://github.com/arhancanli/canli-pit-lake) ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/arhancanli/canli-pit-lake/main) ![GitHub Repo stars](https://img.shields.io/github/stars/arhancanli/canli-pit-lake?style=social) | `Python` | - Point-in-time market data lake on DuckDB and Parquet: every read takes an explicit as-of, corporate actions filter on when they became knowable, and delisted names are kept.
+- [tparquet](https://github.com/aperiodic-io/tparquet) | `Rust`, `Python` | - Parquet with a pcodec codec for numeric columns: trade files at 0.49x the size of default ZSTD(9) Parquet (0.70x with tuned encodings), lossless. Readers need the codec: packages for pandas, Polars and DuckDB, and a CLI that converts back to standard Parquet.
 
 ## Data Source
 - [FilingFirehose](https://github.com/jaablon/filingfirehose-python) - SEC EDGAR JSON API with body-text-classified 8-Ks (catches buried items: 7.3% of Item 8.01 filings flagged), 13D/G with 21+ activist filers tagged, S-3/424B5 ATM detection. Free 72h tier, paid full archive from $29/mo. REST + MCP + Python SDK + GitHub Action.
