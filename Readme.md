@@ -527,6 +527,8 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [CryptoMarkets](https://cryptomarkets.cc/developers) | `REST API`, `MCP` | - Crypto exchange listing, delisting and delisting-warning announcements read from the official pages of Binance, OKX, Bybit, Upbit, Coinbase and other exchanges, with publication time and market; free, no API key.
 - [CoinXview](https://coinxview.com/free-crypto-api) | `REST API` | - Free crypto market data API, no key required: volume-weighted prices from 22 exchanges for 1,200+ coins, OHLC history from the highest-volume exchange (the latest bar may be incomplete), a Fear & Greed index and a 0-100 per-coin risk score (liquidity, listings, cross-exchange spread, volatility). 60 requests/min per IP, CORS enabled.
 
+- [Crypto Exchange Fees](https://github.com/BestBerlin/crypto-exchange-fees) | `Python`, `CSV`, `JSON`, `MCP` | - Estimate base-tier spot and perpetual trading fees from dated schedules, flag missing rates and reproduce conversions from four fee units to basis points.
+
 ### Prediction Markets
 
 - [Parsec](https://github.com/parsecular/parsec-mcp) | `Rust`, `TypeScript`, `Python` | - Prediction market data, execution, and live streams across all major exchanges. [Website](https://parsecapi.com)
