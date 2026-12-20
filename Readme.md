@@ -380,6 +380,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Execution control evidence register](https://imryn.com/blog/execution-control-checklist/2026-08-14/) | `CSV` | - Open checklist of 30 controls for systematic execution (governance, data integrity, pre-trade risk, execution lifecycle, human control, operations), each tied to the evidence that proves it and the failure it prevents. CC BY 4.0.
 - [MT5 Daily Loss Lock Lite](https://github.com/SpectarFX/mt5-daily-loss-lock-lite) | `MQL5` | - Open-source MetaTrader 5 terminal expert advisor that attempts to close positions and delete pending orders upon a daily loss threshold, persisting the lock across restarts; requires a connected running terminal to execute.
 - [binance-liquidation-price](https://github.com/axeautomate1-ui/binance-liquidation-price) | `Python` | - Standard-library calculator for Binance USD-M isolated futures liquidation prices using tiered maintenance-margin brackets.
+- [crypto-quant-calculators](https://github.com/StaRKCrypto/crypto-quant-calculators) | `JavaScript`, `Python` | - MIT-licensed, zero-dependency JavaScript and Python library of crypto trading risk formulas: isolated-margin perp liquidation price and risk-based position sizing, funding cost and APR, leverage PnL/ROE and fee breakeven, Polymarket Kelly sizing and Yes/No arbitrage, impermanent loss, and DCA/CAGR. Free browser calculators at [tools.stark-bot.com](https://tools.stark-bot.com).
 
 ### Optimization
 
