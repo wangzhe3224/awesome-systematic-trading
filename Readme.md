@@ -343,6 +343,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [vlab](https://github.com/aazh2026/vlab) | `Python` | - Backtest validity toolkit: look-ahead guard, overfit gap, walk-forward validation, zero dependencies
 - [Strata](https://github.com/crxscent/strata-kit) | `Web`, `MCP` | - Hosted tester that grades MT5 strategy reports and account histories A-F, flags grid/martingale and held losers, and reruns MQL5 code on real broker ticks with out-of-sample, double-spread and Monte Carlo checks ([stratatester.com](https://stratatester.com)).
 - [goodbye-fuffaguru](https://github.com/proof-over-hype/goodbye-fuffaguru) | `Python` | - Tests the trades and rules shown by social-media trading educators against chance: random entries at the same instants, fake levels, real costs, preregistered verdicts [Reproducible synthetic example](https://github.com/proof-over-hype/goodbye-fuffaguru/tree/main/examples/synthetic_guru/published).
+- [XAUUSD rule tests](https://github.com/haider174986/xauusd-rule-tests) | `Python` | - Runs four popular gold trading rules, or a rule of your own, on your own MetaTrader 5 or CSV bars and compares each with chance runs built from the same bars; results are before the spread.
 
 ### Indicators
 
