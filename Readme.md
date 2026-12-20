@@ -493,6 +493,8 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [AssetFeed](https://assetfeed.com) | `REST API`, `MCP` | - REST classifier for user-supplied financial posts (asset, entity, event type, direction and OCR labels); no historical post or result archive. Remote MCP server also provides market snapshots and mention counts. Free account tier available.
 - [PinnFeed](https://pinnfeed.io/) | `WebSocket`, `REST API`, `MCP` | - Pinnacle sportsbook odds for sports-market research: normalized price updates and no-vig probabilities, with paid closing-line history from November 2026. Free REST tier is delayed and does not include the historical archive.
 - [Glitchbound Hiring Trends](https://glitchbound-jobs.pages.dev/hiring-trends/) | `REST API`, `MCP` | - Alternative equity data tracking open job postings by US-listed ticker from company career sites, with observed posting dates and point-in-time history since August 2026. Free ticker pages; API and MCP via Apify.
+- [XFeedAPI](https://xfeedapi.com) | `REST API`, `MCP` | - Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweet lookup, replies, followers, trends, and lists; $1 = 100,000 non-expiring PAYG credits (5,000-credit 14-day free trial, no card) and optional x402 Base USDC pay-per-request. [Hosted MCP](https://xfeedapi.com/docs/hosted-mcp)
+
 
 ### Crypto
 
