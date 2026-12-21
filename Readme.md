@@ -557,6 +557,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Clear Street](https://docs.clearstreet.com/) | `REST API`, `FIX`, `Python`, `TypeScript`, `Go`, `Java` | - Low-latency broker API for US equities and options: orders, positions, balances, market data, and fundamentals, with official SDKs. [Python SDK](https://github.com/clear-street/clear-street-python)
 - [dhan-gateway](https://github.com/n1ftyn1k/dhan-gateway) | `Python`, `REST API` | - Self-hosted gateway for the DhanHQ (India) broker API: daily TOTP token renewal plus cached, rate-limited NSE/BSE index option chains with Greeks, expiries and OHLC.
 - [trading-alert-automation](https://github.com/Nyria-LLC/trading-alert-automation) | `Python`, `Pine Script` | - Alert message examples, a Pine Script v6 alert builder and a webhook sender for routing TradingView, Discord and Telegram alerts to broker orders. [Demo workflow](https://github.com/Nyria-LLC/trading-alert-automation#quickstart).
+- [Tickwire](https://tickwire.io) | `REST`, `WebSocket`, `MCP`, `Python`, `TypeScript` | - Hosted MetaTrader 4 and 5 API with order execution, streaming market data, idempotent order retries, a free sandbox, and an MCP server for AI agents.
 - [mt5-docker-api](https://github.com/jefrnc/mt5-docker-api) | `Python` | - MetaTrader 5 in Docker (Wine) with a REST API, WebSocket tick streaming and browser VNC access
 - More is coming... (PR welcome)
 
