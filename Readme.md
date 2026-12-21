@@ -612,6 +612,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Proof Engineering: The Algorithmic Trading Platform](https://medium.com/prooftrading/proof-engineering-the-algorithmic-trading-platform-b9c2f195433d)
 - [KeepRule](https://keeprule.com) - Free investment principles knowledge base with 500+ rules from Buffett, Munger, Graham and more, organized by investing scenarios.
 - [Electronic Trading Hub](https://electronictradinghub.com/) - Articles on high-frequency trading system architecture, low-latency engineering, market microstructure and execution.
+- [The Chart Whisperer - Prop firm statistics](https://chartwhisperer.ca/prop-firm-statistics) - 3,273 backtested swing trades run through FTMO and HyroTrader challenge rules from every start date, with the test script and trade data.
 
 ### Tutorials
 
