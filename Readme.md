@@ -398,6 +398,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [pmdarima](https://github.com/alkaline-ml/pmdarima) - A statistical library designed to fill the void in Python's time series analysis capabilities, including the equivalent of R's auto.arima function.
 - [hurst-calculator](https://github.com/Osamwonyi18/hurst-calculator) - Rescaled Range (R/S) analysis for estimating the Hurst exponent of a time series. Classifies series as mean-reverting, random walk, or trending. NumPy-only, single-file Python.
 - [Dense-Armor](https://github.com/tatopenn-cell/Dense-Armor) - Python library on JAX for online learning on streams: changepoint and regime detection, shrinkage covariance and portfolio weights, order flow imbalance, one sample at a time.
+- [GigaBTC](https://github.com/gigabtc-research/gigabtc-model) - Open-source (MIT) walk-forward structural and non-parametric quantile model for long-horizon Bitcoin price forecasting, with out-of-sample benchmarks and a free live web app at [gigabtc.app](https://gigabtc.app).
 
 ## Visualization
 
