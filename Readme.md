@@ -380,6 +380,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Execution control evidence register](https://imryn.com/blog/execution-control-checklist/2026-08-14/) | `CSV` | - Open checklist of 30 controls for systematic execution (governance, data integrity, pre-trade risk, execution lifecycle, human control, operations), each tied to the evidence that proves it and the failure it prevents. CC BY 4.0.
 - [MT5 Daily Loss Lock Lite](https://github.com/SpectarFX/mt5-daily-loss-lock-lite) | `MQL5` | - Open-source MetaTrader 5 terminal expert advisor that attempts to close positions and delete pending orders upon a daily loss threshold, persisting the lock across restarts; requires a connected running terminal to execute.
 - [binance-liquidation-price](https://github.com/axeautomate1-ui/binance-liquidation-price) | `Python` | - Standard-library calculator for Binance USD-M isolated futures liquidation prices using tiered maintenance-margin brackets.
+- [SignalCheckerHQ](https://github.com/signalcheckerhq/mcp-server) | `JavaScript` | - Free read-only remote MCP server and web checker: replays crypto signal calls on real exchange prices after fees, plus liquidation price, position size and how often each leverage was liquidated on real hourly prices.
 
 ### Optimization
 
