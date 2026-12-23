@@ -558,6 +558,8 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [dhan-gateway](https://github.com/n1ftyn1k/dhan-gateway) | `Python`, `REST API` | - Self-hosted gateway for the DhanHQ (India) broker API: daily TOTP token renewal plus cached, rate-limited NSE/BSE index option chains with Greeks, expiries and OHLC.
 - [trading-alert-automation](https://github.com/Nyria-LLC/trading-alert-automation) | `Python`, `Pine Script` | - Alert message examples, a Pine Script v6 alert builder and a webhook sender for routing TradingView, Discord and Telegram alerts to broker orders. [Demo workflow](https://github.com/Nyria-LLC/trading-alert-automation#quickstart).
 - [mt5-docker-api](https://github.com/jefrnc/mt5-docker-api) | `Python` | - MetaTrader 5 in Docker (Wine) with a REST API, WebSocket tick streaming and browser VNC access
+- [tradovate-client](https://github.com/QuantQJ/tradovate-client) | `Python` | - Synchronous client for the Tradovate futures REST and WebSocket APIs, with token renewal, reconnection and explicit handling of orders whose outcome is unknown
+- [anybroker](https://github.com/QuantQJ/anybroker) | `Python` | - One order, position and account interface over Tradovate, Interactive Brokers, Alpaca and CCXT, with TradingView alert routing
 - More is coming... (PR welcome)
 
 ## Quant Shops Code and Blog
