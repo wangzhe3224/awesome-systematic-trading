@@ -621,6 +621,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 ### Courses
 
 - [Hudson and Thames Quantitative Research](https://github.com/hudson-and-thames) - Our mission is to promote the scientific method within investment management by codifying frameworks, algorithms, and best practices.
+- [Quant Trading Videos](https://paperswithbacktest.com/videos) - Free index of 400+ lectures, talks and interviews on quantitative trading, ranked by how many people recommended them on Hacker News, r/quant, r/algotrading and Quant Stack Exchange.
 - More is coming... (PR welcome)
 
 ## Relevant Projects
