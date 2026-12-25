@@ -249,6 +249,7 @@ Note: 如果标有`Live Trading` 表示具有实时交易功能（至少一个�
 - [AkShare](https://github.com/akfamily/akshare) |`Python`| - AKShare 是一个优雅简洁的 Python 金融数据接口库，专为人类打造！ 开源财经数据接口库
 - [Fundamental Analysis Data](https://github.com/JerBouma/FundamentalAnalysis) | `Python` | - 是一个成熟的基本面分析库，能够收集 20.000 多家公司的 20 年公司简介、财务报表、比率和股票数据。
 - [Adanos Market Sentiment API](https://api.adanos.org/docs/) | `REST API` | - 跨平台股票市场情绪 API，结合 Reddit、X/Twitter 和 Polymarket 信号，提供 trending tickers、buzz scores 和情绪指标，适合量化研究工作流。
+- [SoSoValue](https://sosovalue.com/zh/developer/docs) | `REST API` | - 提供美股行情、可按首次披露日期筛选的季报、带日期的 ETF 持仓和现货比特币 ETF 每日资金流。免费版每月可请求 10,000 次，限非商业研究并需注明来源。
 
 ### Crypto
 
