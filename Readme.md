@@ -369,6 +369,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [tf-quant-finance](https://github.com/google/tf-quant-finance) - High-performance TensorFlow library for quantitative finance from Google
 - [vollib](https://github.com/vollib/vollib) | `Python` | - Fundamentally a swig/python wrapper around Peter Jaeckel's lets_be_rational. lets_be_rational focuses exclusively on Black76, while Vollib extends this to add support for Black-Scholes and Black-Scholes-Merton.
 - [vanna](https://github.com/heykav/vanna) | `Python` | - Black-Scholes and CRR-binomial options pricing with Greek-attributed P&L: every trade decomposed into delta/gamma/theta/vega/vanna/volga via a second-order Taylor expansion, with Greeks cross-checked against finite differences and a live in-browser demo running the real engine via Pyodide.
+- [TenorQuant](https://github.com/sigmafieldlabs/tenorquant) | `Rust`, `Python`, `JavaScript` | - Multi-asset derivatives pricing, multi-curve bootstrapping, volatility surfaces (SABR, SVI, Heston), adjoint automatic differentiation Greeks, second-order Taylor P&L attribution, XVA, and ISDA SIMM / SA-CCR risk analytics.
 
 ### Risk
 
