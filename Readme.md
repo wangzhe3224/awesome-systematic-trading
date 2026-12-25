@@ -558,6 +558,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [dhan-gateway](https://github.com/n1ftyn1k/dhan-gateway) | `Python`, `REST API` | - Self-hosted gateway for the DhanHQ (India) broker API: daily TOTP token renewal plus cached, rate-limited NSE/BSE index option chains with Greeks, expiries and OHLC.
 - [trading-alert-automation](https://github.com/Nyria-LLC/trading-alert-automation) | `Python`, `Pine Script` | - Alert message examples, a Pine Script v6 alert builder and a webhook sender for routing TradingView, Discord and Telegram alerts to broker orders. [Demo workflow](https://github.com/Nyria-LLC/trading-alert-automation#quickstart).
 - [mt5-docker-api](https://github.com/jefrnc/mt5-docker-api) | `Python` | - MetaTrader 5 in Docker (Wine) with a REST API, WebSocket tick streaming and browser VNC access
+- [Quantplay](https://www.quantplay.tech/blog/quantplay-mcp-server) | `MCP` | - Hosted MCP server for Indian brokers: one OAuth sign-in lets an AI agent read positions, holdings, orders, margins, P&L and option chains across accounts at 10+ brokers, including Zerodha, Upstox, Angel One and Kotak. Reading is free; placing orders needs your approval and a paid plan.
 - More is coming... (PR welcome)
 
 ## Quant Shops Code and Blog
