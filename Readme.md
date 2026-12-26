@@ -358,6 +358,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [ChartScout](https://chartscout.io) - Real-time crypto chart pattern detection and alerts
 - [Wickra](https://github.com/wickra-lib/wickra) | `Rust` & `Python` & `JavaScript` & `C++` & `C#` & `Go` & `Java` & `R` | - Streaming-first technical-analysis library with 514 O(1)-per-tick indicators across 24 families; bit-exact batch and streaming from one Rust core.
 - [QuantWave](https://github.com/lavs9/quantwave) ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/lavs9/quantwave/main) ![GitHub Repo stars](https://img.shields.io/github/stars/lavs9/quantwave?style=social) | `Python` `Rust` `Polars` | - Polars-native technical analysis and backtesting with bit-identical batch and streaming parity, plus an agent skill for consistent research-to-live strategy code.
+- [alblanztrading-indicators](https://github.com/AlblanzA/alblanztrading-indicators) | `Pine Script` | - Ten open-source Pine Script v6 indicators for TradingView: sessions and killzones, fair value gaps, market structure (BOS/CHoCH), supply and demand zones, harmonic PRZ, correlation matrix and seasonality.
 
 
 ### Pricing
