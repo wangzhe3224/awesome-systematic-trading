@@ -559,6 +559,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [trading-alert-automation](https://github.com/Nyria-LLC/trading-alert-automation) | `Python`, `Pine Script` | - Alert message examples, a Pine Script v6 alert builder and a webhook sender for routing TradingView, Discord and Telegram alerts to broker orders. [Demo workflow](https://github.com/Nyria-LLC/trading-alert-automation#quickstart).
 - [mt5-docker-api](https://github.com/jefrnc/mt5-docker-api) | `Python` | - MetaTrader 5 in Docker (Wine) with a REST API, WebSocket tick streaming and browser VNC access
 - More is coming... (PR welcome)
+- [tradecopierapi-sdk](https://github.com/iamkazi2050/tradecopierapi-sdk) | `Python`, `JavaScript` | - Clients for a hosted REST API that copies trades between MT4 and MT5 accounts, with a free test mode
 
 ## Quant Shops Code and Blog
 
