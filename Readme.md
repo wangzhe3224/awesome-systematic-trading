@@ -475,6 +475,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Trifecta Oscillator](https://github.com/trifectasignals/oscillator-feed) | `JSON` | - Free daily US market-breadth indicator feed with historical values since 1999. The pre-October 2018 segment is reconstructed, the formula was calibrated using data through June 2023, and the forward publication log began in November 2026.
 - [AllRatesToday](https://allratestoday.com/docs/) | `REST API` | - Exchange rate API with live mid-market rates for 160+ currencies, refreshed about every 60 seconds, and official rates from 141 central banks and 68 tax and customs authorities. SDKs for JS/TS, Python, PHP, Go and Rust; free API key tier, history on paid plans.
 - [India Market Open Data](https://github.com/tietiy/india-market-open-data) | `CSV`, `ICS` | - Free CC BY 4.0 datasets for India's NSE built from public NSE sources: trading holidays since 2016 with circular references, every F&O expiry date since 2016 plus upcoming dates, and the daily F&O ban list 2018-2026 with ban episodes.
+- [ValuEdge](https://valuedge.app/connect) | `MCP` | - Hosted equity research and screening tools for AI agents: filter supported stocks by valuation, growth, profitability and quality; review company fundamentals and dated technical indicators. Limited guest security lookup; screening and account data require OAuth, with plan limits. Research only; no trade execution.
 
 ### Alternative
 
