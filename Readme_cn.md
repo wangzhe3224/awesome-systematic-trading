@@ -253,6 +253,8 @@ Note: 如果标有`Live Trading` 表示具有实时交易功能（至少一个�
 ### Crypto
 
 - [Cryptofeed](https://github.com/bmoscon/cryptofeed) |`Python`| - Cryptocurrency Exchange Websocket Data Feed Handler with Asyncio
+- [CoinPaprika](https://docs.coinpaprika.com) | `REST API` | - 加密货币行情 API：价格、成交量、市值、OHLCV 和交易所数据，覆盖 12,000+ 种代币，免费套餐无需 API Key
+- [DexPaprika](https://docs.dexpaprika.com) | `REST API`, `MCP` | - DEX 数据 API：30+ 条链上的流动性池、代币、OHLCV K 线和技术指标，提供 MCP 服务端（[中文介绍](https://mcp.dexpaprika.com/zh)），无需 API Key 即可开始使用
 
 ## Broker APIs
 
