@@ -541,6 +541,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [Resolved Markets](https://resolvedmarkets.com) | `REST API`, `WebSocket`, `MCP` | - Polymarket historical order book snapshots (crypto, sports, weather, economics, equities, social) since March 2026, with trades, settlement results and Hyperliquid perp books, over REST, WebSocket and a hosted MCP server. Free tier (5,000 credits/mo, crypto markets), then from $17/mo.
 - [Prediction Market Pro Stats](https://github.com/tipsstats/prediction-market-pro-stats) | `CSV` | - Weekly aggregate statistics on sports prediction markets from public Polymarket, Kalshi and SX data: per-competition hit rates of screened public accounts, and pre-match favourite calibration by probability band and sport. CC BY 4.0. [Website](https://sg.tips/)
 - [NeuPortal Forecast Ledger](https://github.com/neuportalai-ui/experiment-proofs) | `JSON` | - Public archive of AI forecasts on prediction-market questions: each probability is timestamped in Bitcoin via OpenTimestamps and scored against the market price, with a script to verify every proof. CC BY 4.0. [Website](https://neuportal.ai/experiment)
+- [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk) | `Python` | - Replays prediction market books from snapshots and price updates in Parquet.
 
 ## Broker APIs
 
