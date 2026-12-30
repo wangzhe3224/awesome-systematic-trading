@@ -249,6 +249,7 @@ Note: 如果标有`Live Trading` 表示具有实时交易功能（至少一个�
 - [AkShare](https://github.com/akfamily/akshare) |`Python`| - AKShare 是一个优雅简洁的 Python 金融数据接口库，专为人类打造！ 开源财经数据接口库
 - [Fundamental Analysis Data](https://github.com/JerBouma/FundamentalAnalysis) | `Python` | - 是一个成熟的基本面分析库，能够收集 20.000 多家公司的 20 年公司简介、财务报表、比率和股票数据。
 - [Adanos Market Sentiment API](https://api.adanos.org/docs/) | `REST API` | - 跨平台股票市场情绪 API，结合 Reddit、X/Twitter 和 Polymarket 信号，提供 trending tickers、buzz scores 和情绪指标，适合量化研究工作流。
+- [Gloom](https://gloom.sh/docs/cli-functions) | `CLI`, `MCP` | - 可将历史行情和公司财务报表导出为 JSON 或 CSV。使用免费账户可通过[托管的 MCP 服务器](https://gloom.sh/docs/mcp)检索 SEC 申报文件原文。
 
 ### Crypto
 
