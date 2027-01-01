@@ -227,6 +227,7 @@ Note: the one marked as `Live Trading` has reasonable live trading support for a
 - [AlphaGen](https://github.com/RL-MLDM/alphagen) | `Python` | - Automatic formulaic alpha generation with reinforcement learning.
 - [Genetic-Alpha](https://github.com/Morgansy/Genetic-Alpha) - A genetic programming algorithm used for generating alpha factors in the multi-factor investment strategy
 - [alpha_examples](https://github.com/wukan1986/alpha_examples) - An expression based alpha demo using Polars
+- [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) | `Python` | - LLM multi-agent system that mines WorldQuant BRAIN expression alphas. An adversarial reviewer reruns each candidate and can veto it. 17 of 60 submissions reached SPECTACULAR.
 
 ### Stock picking
 
